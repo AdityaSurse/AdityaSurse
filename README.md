@@ -1,5 +1,5 @@
 #  About Me:
-Hi, I’m Aditya. I’m an aspiring software engineer with a strong interest in how machine learning works under the hood.
+Hi, I’m Aditya. I’m an aspiring software engineer with a strong interest in Machine learning and Software development 
 
 
 
